@@ -1,0 +1,6 @@
+* [General](http://wireshell.pw/)
+* [FAQ](http://wireshell.pw/#faq)
+* [Licence](http://wireshell.pw/#licence)
+* [Contributors](http://wireshell.pw/#contributors)
+* [Code of Conduct](http://wireshell.pw/#code-of-conduct)
+* [Support](http://wireshell.pw/#support)
