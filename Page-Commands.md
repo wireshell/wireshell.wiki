@@ -4,11 +4,11 @@
 $ wireshell page:delete {selector}
 ````
 
-Puts a page into the trash. Selector is either page name or page id. 
+Puts a page into the trash. Selector is either page name, page id or selector. 
 
 ###Available options:
 
-* --rm forces deletes the selected page without putting it in the trash first
+**--rm** forces deletes the selected page without putting it in the trash first
 
 ###Examples
 
