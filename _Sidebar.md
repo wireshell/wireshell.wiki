@@ -1,4 +1,5 @@
 * [General](http://wireshell.pw/)
+* [Changelog](https://github.com/wireshell/wireshell#changelog)
 * [FAQ](http://wireshell.pw/#faq)
 * [Licence](http://wireshell.pw/#licence)
 * [Contributors](http://wireshell.pw/#contributors)
