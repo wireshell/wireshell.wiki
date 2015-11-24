@@ -1,0 +1,1 @@
+[`General`](http://wireshell.pw/) [`Changelog`](https://github.com/wireshell/wireshell#changelog) [`Licence`](http://wireshell.pw/#licence)
