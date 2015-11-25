@@ -1,7 +1,11 @@
-<sub>[General](http://wireshell.pw/)</sub> <sub>|</sub>
-<sub>[Changelog](https://github.com/wireshell/wireshell#changelog)</sub> <sub>|</sub>
-<sub>[FAQ](http://wireshell.pw/#faq)</sub> <sub>|</sub>
-<sub>[Licence](http://wireshell.pw/#licence)</sub> <sub>|</sub>
-<sub>[Contributors](http://wireshell.pw/#contributors)</sub> <sub>|</sub>
-<sub>[Code of Conduct](http://wireshell.pw/#code-of-conduct)</sub> <sub>|</sub>
-<sub>[Support](http://wireshell.pw/#support)</sub>
+![Wireshell Logo](http://wireshell.pw/favicon-16x16.png)
+<sub>
+[General](http://wireshell.pw/) |
+[Changelog](https://github.com/wireshell/wireshell#changelog) |
+[FAQ](http://wireshell.pw/#faq) |
+[Licence](http://wireshell.pw/#licence) |
+[Contributors](http://wireshell.pw/#contributors) |
+[Code of Conduct](http://wireshell.pw/#code-of-conduct) |
+[Support](http://wireshell.pw/#support)
+</sub>
+
