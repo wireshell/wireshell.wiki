@@ -4,4 +4,4 @@
 <sub>[Licence](http://wireshell.pw/#licence)</sub> <sub>|</sub>
 <sub>[Contributors](http://wireshell.pw/#contributors)</sub> <sub>|</sub>
 <sub>[Code of Conduct](http://wireshell.pw/#code-of-conduct)</sub> <sub>|</sub>
-<sub>[Support](http://wireshell.pw/#support)</sub> <sub>|</sub>
+<sub>[Support](http://wireshell.pw/#support)</sub>
